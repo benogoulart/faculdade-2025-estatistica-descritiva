@@ -1,72 +1,56 @@
-# 📊 Estatística Descritiva e Sistemas Lineares com Python
-  
-*Os exercícios foram implementados em **Python**, utilizando um **Jupyter Notebook***.
+<p align="center">
+  <strong>faculdade-2025-estatistica-descritiva</strong>
+</p>
+
+<p align="center">
+  <sub>Estatistica descritiva em Python (Jupyter Notebook) - 2025.</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Python (Jupyter Notebook)">
+  <img src="https://img.shields.io/badge/Ano-2025-1F6FEB?style=flat" alt="Ano: 2025">
+  <img src="https://img.shields.io/badge/Status-Ativo-2EA043?style=flat" alt="Status: Ativo">
+</p>
+
+<p align="center">
+  <a href="#sobre">Sobre</a> •
+  <a href="#tecnologias">Tecnologias</a> •
+  <a href="#como-executar">Como executar</a> •
+  <a href="#estrutura">Estrutura</a> •
+  <a href="#contexto">Contexto</a>
+</p>
 
 ---
 
-## 📂 Estrutura do Repositório
+## Sobre
 
-- `descritiva.ipynb` → Notebook principal com as resoluções passo a passo.
-- `requirements.txt` → Lista de bibliotecas necessárias para rodar o projeto.
+Notebook de estatistica descritiva usando Python.
 
----
+## Tecnologias
 
-## 📖 Conteúdo Abordado
+| Tecnologia | Detalhe |
+|---|---|
+| Python (Jupyter Notebook) | Linguagem/stack principal |
+| Faculdade | Instituição / disciplina |
+| 2025 | Ano |
 
-- Estatísticas descritivas (média, mediana, desvio padrão etc.)
-- Sistemas lineares com Python (uso de `numpy.linalg`)
-- Modelagem de relações lineares (regressão simples com `scikit-learn`)
-- Visualização de dados com `plotly.express`
-- Discussão sobre possíveis modelos não lineares
+## Como executar
 
----
+```bash
+Abra o notebook `.ipynb` no Jupyter ou Google Colab.
+```
 
-## 🚀 Como Executar
+## Estrutura
 
-1. Clone este repositório:
-   ```bash
-   git clone https://github.com/Beno-Goulart/Estatistica-Descritiva.git
-   cd Estatistica-Descritiva
-   ```
+Notebook Jupyter com analises estatisticas.
 
-2. Crie e ative um ambiente virtual (recomendado):
-   ```bash
-   python -m venv venv
-   # Windows
-   venv\Scripts\activate
-   # Linux/Mac
-   source venv/bin/activate
-   ```
+## Contexto
 
-3. Instale as dependências:
-   ```bash
-   pip install -r requirements.txt
-   ```
+- **Instituição:** Faculdade
+- **Ano:** 2025
+- **Tipo:** Projeto escolar / exercício
+- **Repositório original:** `Estatistica-Descritiva`
 
-4. Abra o Jupyter Notebook:
-   ```bash
-   jupyter notebook descritiva.ipynb
-   ```
+## Licença
 
----
-
-## 🛠 Tecnologias Utilizadas
-
-- [Python 3.x](https://www.python.org/)
-- [NumPy](https://numpy.org/)
-- [Pandas](https://pandas.pydata.org/)
-- [scikit-learn](https://scikit-learn.org/)
-- [Plotly](https://plotly.com/python/)
-- [Tabulate](https://pypi.org/project/tabulate/)
-
----
-
-## 📌 Observações
-
-- O exercício segue o enunciado apresentado nos **slides da disciplina**.
-- O notebook inclui comentários explicativos para facilitar o entendimento.
-- Arquivos de ambiente (`venv/` e `.env`) estão ignorados via `.gitignore`.
-
----
-
-✍️ Desenvolvido como parte da disciplina de **Cálculo Computacional e Estatística**.
+Este repositório está sob a licença [MIT](LICENSE).
